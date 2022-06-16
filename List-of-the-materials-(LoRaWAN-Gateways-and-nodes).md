@@ -1,5 +1,5 @@
 This is a not-exhaustive list of my LoRaWAN structure and board elements
-
+![MPTT Regulator](https://eco-sensors.ch/wp-content/uploads/2022/04/ttig-box.jpg "MPTT Regulator")
 # LoRaWAN Gateway 1 (solar)
 * TTIG [Read More](https://www.thethingsindustries.com/docs/gateways/thethingsindoorgateway/)
 * 3x60W second hand solar panel
