@@ -1,6 +1,10 @@
 This is a not-exhaustive list of my LoRaWAN structure and board elements
+# LoRaWAN gateway
+* Rasperry Pi3
+* IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) (PiSupply)
+* Glass fiber LoRa antenna
 
-# LoRaWAN Gateway 1 (solar)
+## LoRaWAN Gateway 1 (solar)
 ![MPTT Regulator](https://github.com/ecosensors/ecosensors/blob/main/Assets/gateway-solar-git.png "MPTT Regulator")
 ![MPTT Regulator](https://eco-sensors.ch/wp-content/uploads/2022/04/ttig-box.jpg "MPTT Regulator")
 
@@ -11,29 +15,24 @@ This is a not-exhaustive list of my LoRaWAN structure and board elements
 * 4G/WiFi router (netgear)
 * Antenna SIRO GP 868 C
 
-# LoRaWAN Gateway 2
+## LoRaWAN Gateway 2
 * TTOG [Read more](https://www.thethingsindustries.com/docs/gateways/thethingsoutdoor/)
 
-# LoRaWAN Gateway 3
+## LoRaWAN Gateway 3
 * Rasoberry Pi3
 * IC880a Concentrator
 * Antenna: 824-896 MHz, 50Ohm, 2dBi, RF power handling: 50 W
 
-# LoRaWAN Gateway 4
+## LoRaWAN Gateway 4
 [Read more](https://eco-sensors.ch/passerelle-lorawan-avec-deux-raspberry-pi3/)
 
 * Nebra IP67 weatherproof
 
-## 4G router
+# 4G router
 * Rasperry Pi3
 * Raspberry Pi 3G/4G & LTE Base HAT
 * Quectel EC25 Mini PCIe 4G/LTE Module
 * 2 LTE antenna
-
-## LoRaWAN gateway
-* Rasperry Pi3
-* IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) (PiSupply)
-* Glass fiber LoRa antenna
 
 
 # LoRaWAN Meteo stations
